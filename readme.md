@@ -10,7 +10,7 @@ Reported in https://github.com/renovatebot/renovate/discussions/48388.
 
 ## Expected behavior
 
-`rpmdev-vercmp 0.9~rc2-7.el10 0.9~rc2-2.el10` says the first is newer, so Renovate should propose `0.9~rc2-7.el10`.
+RPM's own `rpmvercmp` ranks `0.9~rc2-7.el10` above `0.9~rc2-2.el10`, so Renovate should propose `0.9~rc2-7.el10`.
 
 ## Link to the Renovate fix
 
