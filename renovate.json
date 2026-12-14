@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^manifest\\.json$/"],
+      "matchStrings": ["\"(?<depName>[^\"]+)\":\\s*\"(?<currentValue>[^\"]+)\""],
+      "registryUrlTemplate": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/repodata",
+      "datasourceTemplate": "rpm",
+      "versioningTemplate": "rpm"
+    }
+  ]
+}
