@@ -14,4 +14,4 @@ RPM's own `rpmvercmp` ranks `0.9~rc2-7.el10` above `0.9~rc2-2.el10`, so Renovate
 
 ## Link to the Renovate fix
 
-<!-- PR link to be added -->
+https://github.com/renovatebot/renovate/pull/48936
